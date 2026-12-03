@@ -395,7 +395,7 @@
     runStrip("broadcasters", C.broadcasters); runStrip("companies", C.companies);
   }
 
-  // What we do (home and about)
+  // What we do: no page shows this block now (removed from About 2026-12-03); C.services still names the Work filters
   var services = $("services");
   if (services) services.innerHTML = C.services.map(function (s) {
     return '<div data-k="' + s.key + '"><h3><i class="chip"></i>' + esc(s.name) + "</h3><p>" + esc(s.text) + "</p></div>";
