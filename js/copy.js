@@ -275,7 +275,10 @@ window.WIDEI_COPY = {
     // Prospect: a summary of the section about Taimur, with the link back (not the article's text)
     "prospect-2009": "Prospect on Geo TV and Pakistan's media revolution. One section tells how Taimur heard Laal play “Main Nay Kaha”, set to Habib Jalib's poem, at a party in London, persuaded the band to make a video and shot it in a few hours outside their tower block. It drew 40,000 views in its first week, Geo played it on its news channel, and it became a song of the protest movement.",
     "frontline-2009": "The Frontline Club in London screens Democracy in Flames, Taimur's documentary on Pakistan's 2008 election.",
-    "screen-2011": "Screen's review from Sundance of The Bengali Detective, which credits its editors, Taimur Khan and Tom Hemmings."
+    "screen-2011": "Screen's review from Sundance of The Bengali Detective, which credits its editors, Taimur Khan and Tom Hemmings.",
+    // Skylight: Taimur's software company. The Guardian piece is his own signed article, not coverage.
+    "guardian-2013": "Taimur writes for the Guardian's Small Business Network, as managing director of Skylight Interactive, about the web software Skylight built to run its projects, client reporting and invoicing in one place.",
+    "ftadviser-2015": "FT Adviser asks Taimur, as founder of the productivity app Skylight, for his eight steps to managing time in a small business: set routines, delegate, keep email to fixed slots, and stop to review what works."
   },
 
   // ---- Loglines, by project id. Redrafted from data/projects.json; same facts, one voice. ------
