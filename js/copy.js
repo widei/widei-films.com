@@ -108,7 +108,7 @@ window.WIDEI_COPY = {
     lanes: ["Edit and finishing", "Production", "Festivals and press"], nopic: "No picture from these years yet",
     prev: "Earlier", next: "Later", credit: "credit", credits: "credits", toEra: "Shows this era below the timeline",
     skip: ["twi-festivals", "iceland-ponies"] },   // credits kept off the timeline (still on the Work page)
-  proof: { title: "Who we have cut for", broadcasters: "Broadcasters and streamers", companies: "Production companies" },
+  proof: { title: "We have worked with", broadcasters: "Broadcasters and streamers", companies: "Production companies" },
 
   // ---- Home and About: what we do ------------------------------------------------------------
   services: [
